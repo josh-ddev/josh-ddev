@@ -4,7 +4,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Software+Developer;React+%2B+TypeScript+Builder;Clean+UI%2C+Real+Products;Full-Stack+Web+Apps)](https://git.io/typing-svg)
 
-**I build complete web apps with React, TypeScript and Node.js.**
+**I build complete web apps with React, TypeScript, Next.js and Node.js.**
 **Clean interfaces on the front. Solid APIs and databases on the back.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-josh--ddev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josh-ddev)
