@@ -18,7 +18,7 @@
 
 I am a software developer. I build web apps from the first pixel to the database.
 
-I build interfaces with React, TypeScript and Tailwind CSS. I care about small details:
+I build interfaces with React, TypeScript, Next.js and Tailwind CSS. I care about small details:
 clear layouts, good spacing, simple flows and code that other people can read. On the
 backend I work with Node.js, Express and PostgreSQL. I design the database, build the REST
 API, add secure authentication and check every action on the server.
