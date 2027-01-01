@@ -108,8 +108,8 @@ in sync.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [FlowSpace](https://github.com/josh-ddev/flowspace) | Project management app with workspaces, projects and a Kanban board | React, TypeScript, Tailwind, Node.js, Express, PostgreSQL |
-| [Crypto-Dash](https://github.com/josh-ddev/Crypto-Dash) | Crypto price listing app | JavaScript |
-| [Bookmark-Manager](https://github.com/josh-ddev/Bookmark-Manager) | A simple app to save and manage bookmarks | TypeScript |
+| [Crypto-Dash](https://github.com/josh-ddev/Crypto-Dash) | Crypto price listing app | JavaScript, React, CoinGecko API |
+| [Bookmark-Manager](https://github.com/josh-ddev/Bookmark-Manager) | A simple app to save and manage bookmarks | TypeScript, React, shadcn/ui |
 | [hangman](https://github.com/josh-ddev/hangman) | Hangman game challenge from Frontend Mentor | JavaScript |
 
 More projects are on my [GitHub profile](https://github.com/josh-ddev).
