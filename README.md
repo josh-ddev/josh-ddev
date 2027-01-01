@@ -131,8 +131,8 @@ More projects are on my [GitHub profile](https://github.com/josh-ddev).
 
 ## 📊 GitHub Stats
 
-![Joshua's GitHub stats](https://github-readme-stats.vercel.app/api?username=josh-ddev&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=josh-ddev&layout=compact&theme=tokyonight&hide_border=true)
+![Joshua's GitHub stats](https://github-stats-extended.vercel.app/api?username=josh-ddev&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=josh-ddev&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
