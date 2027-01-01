@@ -23,13 +23,13 @@ clear layouts, good spacing, simple flows and code that other people can read. O
 backend I work with Node.js, Express and PostgreSQL. I design the database, build the REST
 API, add secure authentication and check every action on the server.
 
-I build real products. Every project I ship has a clear plan: architecture, database design,
-API design, security and tests. That way the code and the docs stay in sync.
+I ship complete products. Each project has a clear plan: architecture, database design,
+API design, security and tests.
 
-- 🔭 Currently building **FlowSpace**, a full-stack project management app.
-- 💬 Ask me about **React, TypeScript, Tailwind CSS and Node.js**.
-- 🎯 Focus: clean UI, secure APIs and complete products that people can use.
-- ⚡ I like simple code, clear structure and real projects over tutorials.
+- 🔭 Currently building **FlowSpace**, a full-stack project management platform.
+- 💬 Ask me about **React, TypeScript, Tailwind CSS, Node.js and PostgreSQL**.
+- 🎯 Focus: clean UI, secure APIs and reliable products.
+- ⚡ I value simple code, clear structure and systems that are easy to maintain.
 
 ---
 
@@ -99,8 +99,7 @@ hold projects, and projects hold tasks on a Kanban board.
   authorization checked on the backend for every action.
 
 I own the whole build of FlowSpace: architecture, database design, API design, security and
-testing. All decisions are written down in the project docs, so the code and the docs stay
-in sync.
+testing.
 
 ---
 
