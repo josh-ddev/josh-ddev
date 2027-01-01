@@ -109,10 +109,10 @@ in sync.
 | Project | What it is | Built with |
 | --- | --- | --- |
 | [FlowSpace](https://github.com/josh-ddev/flowspace) | Project management app with workspaces, projects and a Kanban board | React, TypeScript, Tailwind, Node.js, Express, PostgreSQL |
+| [Telemex](https://github.com/telemex-ng) | Joined in building an HMIS (hospital management information system) | Go, React, PostgreSQL |
+| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | Next.js, TypeScript, Tailwind, Zod |
 | [Crypto-Dash](https://github.com/josh-ddev/Crypto-Dash) | Crypto price listing app | JavaScript, React, CoinGecko API |
 | [Bookmark-Manager](https://github.com/josh-ddev/Bookmark-Manager) | A simple app to save and manage bookmarks | TypeScript, React, shadcn/ui |
-| [Telemex](https://github.com/telemex-ng) | White-label EMR for hospitals; turns every consultation into a complete patient record | Go, React, PostgreSQL |
-| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | Next.js, TypeScript, Tailwind, Zod |
 
 More projects are on my [GitHub profile](https://github.com/josh-ddev).
 
