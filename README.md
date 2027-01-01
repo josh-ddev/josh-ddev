@@ -2,10 +2,10 @@
 
 # Hi, I'm Joshua 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Front-End+Developer;React+%2B+TypeScript+Builder;Clean+UI%2C+Real+Products;Learning+Full-Stack+One+Project+at+a+Time)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Software+Developer;React+%2B+TypeScript+Builder;Clean+UI%2C+Real+Products;Full-Stack+Web+Apps)](https://git.io/typing-svg)
 
-**I build clean, fast web interfaces with React and TypeScript.**
-**Right now I am going full-stack, one real project at a time.**
+**I build complete web apps with React, TypeScript and Node.js.**
+**Clean interfaces on the front. Solid APIs and databases on the back.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-josh--ddev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josh-ddev)
 [![Email](https://img.shields.io/badge/Email-sundayjoshuaotuke%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sundayjoshuaotuke@gmail.com)
@@ -16,21 +16,20 @@
 
 ## 👋 About Me
 
-I am a front-end developer who loves turning ideas into clean, usable interfaces.
+I am a software developer. I build web apps from the first pixel to the database.
 
-I started with HTML, CSS and JavaScript, then moved into React and TypeScript. Today I build
-apps with React, TypeScript and Tailwind CSS, and I care about small details: clear layouts,
-good spacing, simple flows and code that other people can read.
+I build interfaces with React, TypeScript and Tailwind CSS. I care about small details:
+clear layouts, good spacing, simple flows and code that other people can read. On the
+backend I work with Node.js, Express and PostgreSQL. I design the database, build the REST
+API, add secure authentication and check every action on the server.
 
-I am now learning the other half of the stack: backend development with Node.js, Express,
-PostgreSQL and secure authentication. My goal is simple: to build complete products from
-the first pixel to the database, and to understand every part of what I ship.
+I build real products. Every project I ship has a clear plan: architecture, database design,
+API design, security and tests. That way the code and the docs stay in sync.
 
 - 🔭 Currently building **FlowSpace**, a full-stack project management app.
-- 🌱 Learning **Node.js, Express, PostgreSQL, authentication and backend design**.
-- 💬 Ask me about **React, TypeScript and Tailwind CSS**.
-- 🎯 Goal: become a full-stack developer who plans, builds and ships complete apps.
-- ⚡ I like clean UI, simple code and real projects over tutorials.
+- 💬 Ask me about **React, TypeScript, Tailwind CSS and Node.js**.
+- 🎯 Focus: clean UI, secure APIs and complete products that people can use.
+- ⚡ I like simple code, clear structure and real projects over tutorials.
 
 ---
 
@@ -51,7 +50,7 @@ the first pixel to the database, and to understand every part of what I ship.
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
 
-### Backend (learning and building with)
+### Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -59,6 +58,7 @@ the first pixel to the database, and to understand every part of what I ship.
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![bcrypt](https://img.shields.io/badge/bcrypt-003A70?style=for-the-badge&logo=letsencrypt&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 
 ### Tools
 
@@ -97,9 +97,9 @@ hold projects, and projects hold tasks on a Kanban board.
 - **Security:** passwords hashed with bcrypt, refresh tokens stored as hashes,
   authorization checked on the backend for every action.
 
-I am building FlowSpace to learn full-stack engineering properly: architecture, database
-design, API design, security and testing. All decisions are written down in the project
-docs, so the code and the docs stay in sync.
+I own the whole build of FlowSpace: architecture, database design, API design, security and
+testing. All decisions are written down in the project docs, so the code and the docs stay
+in sync.
 
 ---
 
@@ -116,14 +116,13 @@ More projects are on my [GitHub profile](https://github.com/josh-ddev).
 
 ---
 
-## 📚 What I'm Learning Now
+## 💡 How I Work
 
-- Backend architecture with Node.js and Express.
-- Database design and SQL with PostgreSQL.
-- Authentication with JWT access and refresh tokens.
-- Input validation with Zod on both sides.
-- Writing tests with Vitest and Supertest.
-- How to plan and ship a real product from start to finish.
+- **Start with the plan:** product scope, architecture and database design before code.
+- **Keep layers clean:** routes, controllers, services and data access each have one job.
+- **Check input twice:** Zod validation in the browser and on the server.
+- **Secure by default:** strong password hashing, short-lived tokens and backend authorization.
+- **Write it down:** docs and decisions live with the code.
 
 ---
 
