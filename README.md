@@ -112,7 +112,7 @@ in sync.
 | [Crypto-Dash](https://github.com/josh-ddev/Crypto-Dash) | Crypto price listing app | JavaScript, React, CoinGecko API |
 | [Bookmark-Manager](https://github.com/josh-ddev/Bookmark-Manager) | A simple app to save and manage bookmarks | TypeScript, React, shadcn/ui |
 | [Telemex](https://github.com/telemex-ng) | Joined in building an HMIS (hospital management information system) | Go, React, PostgreSQL |
-| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | Next.js |
+| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | Next.js, TypeScript, Tailwind, Zod |
 
 More projects are on my [GitHub profile](https://github.com/josh-ddev).
 
