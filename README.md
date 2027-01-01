@@ -49,6 +49,7 @@ API design, security and tests. That way the code and the docs stay in sync.
 ![React Hook Form](https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white)
 ![shadcn/ui](https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&logo=shadcnui&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 
 ### Backend
 
@@ -111,7 +112,7 @@ in sync.
 | [Crypto-Dash](https://github.com/josh-ddev/Crypto-Dash) | Crypto price listing app | JavaScript, React, CoinGecko API |
 | [Bookmark-Manager](https://github.com/josh-ddev/Bookmark-Manager) | A simple app to save and manage bookmarks | TypeScript, React, shadcn/ui |
 | [Telemex](https://github.com/telemex-ng) | Joined in building an HMIS (hospital management information system) | Go, React, PostgreSQL |
-| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | React, TypeScript, Tailwind |
+| [EkoMass](https://github.com/EkoMass) | EkoMass, a marketplace connecting local manufacturers, suppliers and shoppers | Next.js |
 
 More projects are on my [GitHub profile](https://github.com/josh-ddev).
 
